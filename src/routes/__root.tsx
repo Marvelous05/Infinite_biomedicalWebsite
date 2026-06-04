@@ -86,6 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "Infinite Biomedical Solutions" },
       { property: "og:title", content: "Medical Equipment Supplier Zimbabwe | Infinite Biomedical Solutions" },
       { property: "og:description", content: "Hospital equipment, biomedical devices, diagnostic and patient monitoring solutions across Zimbabwe." },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Infinite Biomedical Solutions" },
       { name: "twitter:card", content: "summary_large_image" },

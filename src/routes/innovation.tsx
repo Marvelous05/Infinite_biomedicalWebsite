@@ -11,9 +11,9 @@ export const Route = createFileRoute("/innovation")({
       { name: "description", content: "Smart healthcare technologies, remote patient monitoring and automated systems researched and developed in Zimbabwe." },
       { property: "og:title", content: "Driving Healthcare Innovation" },
       { property: "og:description", content: "Research and development of smart healthcare technologies." },
-      { property: "og:url", content: "/innovation" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/innovation" },
     ],
-    links: [{ rel: "canonical", href: "/innovation" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/innovation" }],
   }),
   component: Innovation,
 });

@@ -11,9 +11,9 @@ export const Route = createFileRoute("/products")({
       { name: "description", content: "Browse hospital furniture, patient care, surgical, diagnostic, laboratory and specialized medical equipment supplied across Zimbabwe." },
       { property: "og:title", content: "Medical Equipment Products Zimbabwe" },
       { property: "og:description", content: "Hospital beds, patient monitors, surgical and diagnostic equipment." },
-      { property: "og:url", content: "/products" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/products" },
     ],
-    links: [{ rel: "canonical", href: "/products" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/products" }],
   }),
   component: Products,
 });
