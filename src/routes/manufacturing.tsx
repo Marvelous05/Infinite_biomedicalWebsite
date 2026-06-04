@@ -11,9 +11,9 @@ export const Route = createFileRoute("/manufacturing")({
       { name: "description", content: "We manufacture IV drip stands, cardiac tables, hospital furniture and custom medical equipment in Zimbabwe." },
       { property: "og:title", content: "Locally Manufactured Medical Equipment" },
       { property: "og:description", content: "Zimbabwean-made hospital furniture and biomedical equipment." },
-      { property: "og:url", content: "/manufacturing" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/manufacturing" },
     ],
-    links: [{ rel: "canonical", href: "/manufacturing" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/manufacturing" }],
   }),
   component: Manufacturing,
 });

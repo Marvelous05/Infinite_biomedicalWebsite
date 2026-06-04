@@ -11,9 +11,9 @@ export const Route = createFileRoute("/services")({
       { name: "description", content: "Medical equipment supply, installation, preventive maintenance, repairs, biomedical consulting and training across Zimbabwe." },
       { property: "og:title", content: "Our Services" },
       { property: "og:description", content: "Supply, installation, maintenance, training and support." },
-      { property: "og:url", content: "/services" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/services" },
     ],
-    links: [{ rel: "canonical", href: "/services" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/services" }],
   }),
   component: Services,
 });

@@ -17,9 +17,9 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: "Contact Infinite Biomedical Solutions in Harare, Zimbabwe. Request a quote, ask about products, or schedule a consultation." },
       { property: "og:title", content: "Contact Infinite Biomedical Solutions" },
       { property: "og:description", content: "Get in touch with our team in Harare, Zimbabwe." },
-      { property: "og:url", content: "/contact" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/contact" },
     ],
-    links: [{ rel: "canonical", href: "/contact" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/contact" }],
   }),
   component: Contact,
 });

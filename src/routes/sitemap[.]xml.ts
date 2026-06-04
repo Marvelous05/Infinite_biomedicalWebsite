@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
-const BASE_URL = "";
+const BASE_URL = "https://www.infinitebiomedsol.com";
 const entries = [
   { path: "/", priority: "1.0" },
   { path: "/about", priority: "0.8" },

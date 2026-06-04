@@ -10,9 +10,9 @@ export const Route = createFileRoute("/blog")({
       { name: "description", content: "Insights on medical equipment procurement, patient monitoring, biomedical technology and hospital management in Zimbabwe." },
       { property: "og:title", content: "Healthcare Equipment Blog" },
       { property: "og:description", content: "Articles on hospital equipment, biomedical technology and healthcare in Zimbabwe." },
-      { property: "og:url", content: "/blog" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/blog" },
     ],
-    links: [{ rel: "canonical", href: "/blog" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/blog" }],
   }),
   component: Blog,
 });

@@ -11,9 +11,9 @@ export const Route = createFileRoute("/about")({
       { name: "description", content: "Learn about Infinite Biomedical Solutions — a Zimbabwean medical equipment manufacturer and supplier committed to improving healthcare through continuous innovation." },
       { property: "og:title", content: "About Infinite Biomedical Solutions" },
       { property: "og:description", content: "Zimbabwean medical equipment manufacturer and supplier, founded 2024." },
-      { property: "og:url", content: "/about" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/about" },
     ],
-    links: [{ rel: "canonical", href: "/about" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/about" }],
   }),
   component: About,
 });

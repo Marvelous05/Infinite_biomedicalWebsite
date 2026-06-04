@@ -12,9 +12,9 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Leading medical equipment supplier and biomedical manufacturer in Zimbabwe. Hospital beds, patient monitors, IV stands, diagnostic and surgical equipment. Request a quote today." },
       { property: "og:title", content: "Medical Equipment Supplier Zimbabwe | Infinite Biomedical Solutions" },
       { property: "og:description", content: "Innovative medical equipment for hospitals, clinics and labs across Zimbabwe." },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://www.infinitebiomedsol.com/" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://www.infinitebiomedsol.com/" }],
   }),
   component: Index,
 });
